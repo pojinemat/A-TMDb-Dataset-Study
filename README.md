@@ -72,7 +72,7 @@ The spiral increase in revenue near the late 30s were due to the introduction of
 
 
 
-<img width="1159" height="624" alt="image" src="https://github.com/user-attachments/assets/99fec438-042c-40cb-817e-cd0630ea5f8b" 
+<img width="1159" height="624" alt="image" src="https://github.com/user-attachments/assets/99fec438-042c-40cb-817e-cd0630ea5f8b" />
 
 
 
